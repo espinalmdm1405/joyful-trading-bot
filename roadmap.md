@@ -11,3 +11,4 @@
 - [x] Panel de resultados semanales en la app (últimos 7 días, ganadoras/perdedoras, gráfico diario)
 - [x] Módulo avanzado: estrategia con reglas, puntuación, relación 1,5, prueba histórica
 - [ ] Revisar resultados reales semanales de la nueva estrategia (validación histórica salió negativa)
+- [ ] Copiar únicamente señales de un grupo de Telegram (conexión, ejemplo de señal, recepción y ejecución)
